@@ -43,6 +43,32 @@ Memento Mori displays a life calendar in your menu bar, where each dot represent
 3. Set your birthday and expected lifespan
 4. Optional: Enable "Start at Login" to launch automatically
 
+## Troubleshooting
+
+### "Apple could not verify memento-mori is free of malware"
+
+If you see this warning when opening the app, it's because the app isn't notarized by Apple (requires a paid developer account). The app is open source and safe to use. To bypass this warning:
+
+**Method 1: Right-click to open**
+1. Right-click (or Control-click) the app in Applications
+2. Select "Open" from the menu
+3. Click "Open" in the dialog that appears
+4. The app will now open and remember this choice
+
+**Method 2: System Settings**
+1. Try to open the app normally (you'll see the warning)
+2. Go to System Settings → Privacy & Security
+3. Scroll down to the Security section
+4. Click "Open Anyway" next to the memento-mori message
+5. Confirm by clicking "Open"
+
+**Method 3: Remove quarantine attribute (Terminal)**
+```bash
+xattr -d com.apple.quarantine /Applications/memento-mori.app
+```
+
+After using any of these methods once, macOS will remember your choice and open the app normally in the future.
+
 ## Screenshots
 
 ![Full Desktop View](docs/full-desktop.png)
