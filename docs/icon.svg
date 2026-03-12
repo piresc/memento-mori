@@ -1,0 +1,66 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="#1a1a1a" rx="180"/>
+  
+  <!-- Life grid concept - simplified 7x7 grid representing weeks -->
+  <g transform="translate(282, 282)">
+    <!-- Filled dots (lived weeks) - top rows -->
+    <circle cx="50" cy="50" r="18" fill="#ffffff"/>
+    <circle cx="110" cy="50" r="18" fill="#ffffff"/>
+    <circle cx="170" cy="50" r="18" fill="#ffffff"/>
+    <circle cx="230" cy="50" r="18" fill="#ffffff"/>
+    <circle cx="290" cy="50" r="18" fill="#ffffff"/>
+    <circle cx="350" cy="50" r="18" fill="#ffffff"/>
+    <circle cx="410" cy="50" r="18" fill="#ffffff"/>
+    
+    <circle cx="50" cy="110" r="18" fill="#ffffff"/>
+    <circle cx="110" cy="110" r="18" fill="#ffffff"/>
+    <circle cx="170" cy="110" r="18" fill="#ffffff"/>
+    <circle cx="230" cy="110" r="18" fill="#ffffff"/>
+    <circle cx="290" cy="110" r="18" fill="#ffffff"/>
+    <circle cx="350" cy="110" r="18" fill="#ffffff"/>
+    <circle cx="410" cy="110" r="18" fill="#ffffff"/>
+    
+    <circle cx="50" cy="170" r="18" fill="#ffffff"/>
+    <circle cx="110" cy="170" r="18" fill="#ffffff"/>
+    <circle cx="170" cy="170" r="18" fill="#ffffff"/>
+    <circle cx="230" cy="170" r="18" fill="#ffffff"/>
+    
+    <!-- Empty dots (remaining weeks) - bottom rows -->
+    <circle cx="290" cy="170" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="350" cy="170" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="410" cy="170" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    
+    <circle cx="50" cy="230" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="110" cy="230" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="170" cy="230" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="230" cy="230" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="290" cy="230" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="350" cy="230" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="410" cy="230" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    
+    <circle cx="50" cy="290" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="110" cy="290" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="170" cy="290" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="230" cy="290" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="290" cy="290" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="350" cy="290" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="410" cy="290" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    
+    <circle cx="50" cy="350" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="110" cy="350" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="170" cy="350" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="230" cy="350" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="290" cy="350" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="350" cy="350" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="410" cy="350" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    
+    <circle cx="50" cy="410" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="110" cy="410" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="170" cy="410" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="230" cy="410" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="290" cy="410" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="350" cy="410" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="410" cy="410" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+  </g>
+</svg>
