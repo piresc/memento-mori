@@ -5,7 +5,7 @@
 A minimalist macOS menu bar app that visualizes your life in weeks, inspired by the Stoic practice of mortality contemplation.
 
 <p align="center">
-  <img src="docs/icon.svg" alt="Memento Mori Icon" width="200"/>
+  <img src="docs/logo.png" alt="Memento Mori Icon" width="200"/>
 </p>
 
 ![App Detail View](docs/detail.png)
