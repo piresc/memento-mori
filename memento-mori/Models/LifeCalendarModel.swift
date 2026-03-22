@@ -19,27 +19,31 @@ class LifeCalendarModel: ObservableObject {
     init() { }
     
     func recalculate(birthday: Date, expectedLifespan: Int) {
-        self.expectedLifespanYears = expectedLifespan
-        self.totalWeeks = expectedLifespan * weeksInYear
+        let newTotal = expectedLifespan * weeksInYear
         
         let now = Date()
         let calendar = Calendar.current
-        
-        // Use .day to get total days between dates, then convert to weeks
         let components = calendar.dateComponents([.day], from: birthday, to: now)
         let totalDays = components.day ?? 0
-        let lived = totalDays / 7
+        let newLived = max(0, min(totalDays / 7, newTotal))
         
-        self.weeksLived = max(0, min(lived, totalWeeks))
+        // Skip rebuild if nothing actually changed
+        if newTotal == self.totalWeeks && newLived == self.weeksLived {
+            return
+        }
         
-        if totalWeeks > 0 {
-            self.lifeProgress = Double(weeksLived) / Double(totalWeeks)
+        self.expectedLifespanYears = expectedLifespan
+        self.totalWeeks = newTotal
+        self.weeksLived = newLived
+        
+        if newTotal > 0 {
+            self.lifeProgress = Double(newLived) / Double(newTotal)
         } else {
             self.lifeProgress = 0.0
         }
         
-        self.lifeWeeks = (0..<totalWeeks).map { index in
-            LifeWeek(id: index, isLived: index < self.weeksLived)
+        self.lifeWeeks = (0..<newTotal).map { index in
+            LifeWeek(id: index, isLived: index < newLived)
         }
     }
 }

@@ -1,8 +1,15 @@
 import SwiftUI
 import ServiceManagement
+import os.log
+
+private let logger = Logger(subsystem: Bundle.main.bundleIdentifier ?? "memento-mori", category: "Settings")
 
 struct SettingsView: View {
     @ObservedObject var settings: SettingsStore
+    
+    private var maxBirthday: Date {
+        Calendar.current.date(byAdding: .day, value: -1, to: Date()) ?? Date()
+    }
     
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
@@ -12,7 +19,7 @@ struct SettingsView: View {
             DatePicker(
                 "Birthday",
                 selection: $settings.birthday,
-                in: ...Calendar.current.date(byAdding: .day, value: -1, to: Date())!,
+                in: ...maxBirthday,
                 displayedComponents: .date
             )
             
@@ -32,7 +39,7 @@ struct SettingsView: View {
         .frame(width: 380, height: 220)
     }
     
-    func updateLoginItem(enabled: Bool) {
+    private func updateLoginItem(enabled: Bool) {
         do {
             if enabled {
                 try SMAppService.mainApp.register()
@@ -40,7 +47,7 @@ struct SettingsView: View {
                 try SMAppService.mainApp.unregister()
             }
         } catch {
-            print("Failed to toggle login item: \(error)")
+            logger.error("Failed to toggle login item: \(error.localizedDescription)")
         }
     }
 }

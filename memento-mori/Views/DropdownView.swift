@@ -23,8 +23,5 @@ struct DropdownView: View {
         }
         .fixedSize(horizontal: true, vertical: false)
         .background(Color.appBackground(isDarkMode: settings.isDarkMode))
-        .onAppear {
-            model.recalculate(birthday: settings.birthday, expectedLifespan: settings.expectedLifespan)
-        }
     }
 }
